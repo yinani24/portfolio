@@ -31,7 +31,7 @@ export default function HomePage() {
         <div>
         <h2 id="about-heading">Hello, I&apos;m Yash.</h2>
         <p>I build software, work with AI, and enjoy figuring out how things work. I&apos;m a founding AI engineer at Velanir.</p>
-        <p>I studied Computer Science at UC Davis and grew up in Dubai. This is my little corner of the web.</p>
+        <p>I studied Computer Science at UC Davis and grew up in Dubai. This is my little corner of the web: <a href="https://yash-inani.vercel.app/">yash-inani.vercel.app</a>.</p>
         </div>
         <Image className="personal-portrait" src={headshot} alt="Yash Inani" width={168} height={168} sizes="(max-width: 520px) 140px, 168px" priority />
       </section>

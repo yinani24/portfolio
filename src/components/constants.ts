@@ -27,7 +27,7 @@ export const projects: ProjectsProps[] = [
     {'title': "Simulation: Crypto Currency", "description": "A customizable cryptocurrency platform that enables all users to act as miners and traders across multiple simulated environments.", 
     "link": "https://github.com/yinani24/simulation", 'tags':  ['Golang', 'MongoDB', 'Fiber', 'GORM', 'PostgreSQL', 'React', 'TypeScript', 'TailwindCSS', 'All'], 
     'image': simulation, width: 500, height: 500},
-    {'title': "Text Editor", "description": "A command line-based text editor addressing the need for insertion, deletion, undo, redo functionalities, and seamless cursor movement.", "link": "https://github.com/yinani24/Text-Editor",
+    {'title': "Text Editor", "description": "A command line-based text editor addressing the need for insertion, deletion, undo, redo functionalities, and seamless cursor movement.", "link": "https://github.com/yinani24/text_editor",
     'tags': ['C++', 'All'], 'image': TextEditor, width: 250, height: 200},
     {'title': "Shell", "description": "UNIX shell program written in C that handles command parsing, execution, and management, including input/output redirection, piping, and background process execution.", "link": "https://github.com/yinani24/shell",
     'tags': ['C', 'All'], 'image': Shell, width: 500, height: 500},
